@@ -310,3 +310,8 @@ html[data-theme="dark"] .lp-theme .fa-moon { display: none; }
   .lp-caret { animation: none; }
   .lp-glass, .lp-signin { transition: none; }
 }
+
+/* ---- Teaser video: sized by the screen's height so heading + video + caption fit one screen ---- */
+.lp-video { margin: 0 auto; width: min(100%, calc((100dvh - var(--lp-bar-h, 64px) - 260px) * 16 / 9)); min-width: min(100%, 480px); }
+.lp-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 20px; background: #0b0e13; box-shadow: var(--lp-shadow); }
+.lp-video figcaption { margin-top: 10px; text-align: center; font-size: 12px; color: var(--lp-muted); }

@@ -50,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap"></noscript>
-<link rel="stylesheet" href="landing.css?v=20261031a">
+<link rel="stylesheet" href="landing.css?v=20261212a">
 <script src="https://accounts.google.com/gsi/client" async></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
@@ -59,7 +59,7 @@
 
 
 </style>
-<link rel="stylesheet" href="app.css?v=20261031a">
+<link rel="stylesheet" href="app.css?v=20261212a">
 </head>
 <body>
 
@@ -69,6 +69,7 @@
   <header class="lp-bar">
     <a class="lp-brand" href="#top"><img src="assets/icon.svg" alt=""><span>pixels</span></a>
     <nav class="lp-nav" aria-label="Sections">
+      <a href="#watch">Watch</a>
       <a href="#how">How it works</a>
       <a href="#crop">Smart crop</a>
       <a href="#viewer">Viewer</a>
@@ -119,6 +120,21 @@
             <div class="lp-tile on"><img src="assets/landing/tile-1108099.webp" alt="Two puppies in flowers" width="280" height="280" loading="lazy"><span class="lp-check"><i class="fa-solid fa-check"></i></span><span class="lp-q">4K</span></div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="lp-group" id="watch">
+      <div class="lp-inner">
+        <div class="lp-head">
+          <div><p class="lp-eyebrow">Watch</p><h2>The whole flow, <em>in under a minute</em>.</h2></div>
+          <p>Search Pexels, batch a list of queries, smart-crop every photo, pick the keepers from the keyboard and save the set to Google Drive.</p>
+        </div>
+        <figure class="lp-video">
+          <video controls playsinline preload="none" poster="assets/video/teaser-poster.jpg" width="1280" height="720" aria-label="Pixels teaser video, 52 seconds, with narration">
+            <source src="assets/video/teaser.mp4" type="video/mp4">
+          </video>
+          <figcaption>Voice: ElevenLabs · Photos: Pexels</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -295,16 +311,16 @@
 
 <footer class="appfooter">Pixels · Media from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></footer>
 
-<script src="config.js?v=20261031a"></script>
+<script src="config.js?v=20261212a"></script>
 <!-- Data engine + connector host (the pluggable platform) -->
 <script src="vendor/jszip.min.js"></script>
 <script src="vendor/smartcrop.min.js"></script>
-<script src="engine.js?v=20261031a"></script>
-<script src="host.js?v=20261031a"></script>
-<script src="processors/square-smart.js?v=20261031a"></script>
-<script src="connectors/puzzle-builder.js?v=20261031a"></script>
-<script src="connectors/saved.js?v=20261031a"></script>
-<script src="landing.js?v=20261031a"></script>
+<script src="engine.js?v=20261212a"></script>
+<script src="host.js?v=20261212a"></script>
+<script src="processors/square-smart.js?v=20261212a"></script>
+<script src="connectors/puzzle-builder.js?v=20261212a"></script>
+<script src="connectors/saved.js?v=20261212a"></script>
+<script src="landing.js?v=20261212a"></script>
 <script>
   const $ = (s) => document.querySelector(s);
   const API_BASE = window.PIXELS_API_BASE || "";
