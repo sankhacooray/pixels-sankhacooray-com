@@ -229,8 +229,10 @@ html[data-theme="dark"] .lp-theme .fa-moon { display: none; }
 
 /* ---- Footer: one line at the bottom of the last screen (rules 5, 18) ---- */
 .lp-group:last-child .lp-inner:last-of-type { margin-bottom: auto; }
+/* Design suite app bar (cdn sankha-apps.js) sits just above the footer line and takes its auto margin. */
+#scn-apps { margin-top: auto; padding-top: clamp(20px, 4vh, 40px); min-height: 36px; display: flex; justify-content: center; }
 .lp-foot {
-  margin-top: auto; padding-top: clamp(20px, 4vh, 40px);
+  padding-top: clamp(12px, 2.4vh, 22px);
   display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: nowrap;
   font-size: 13px; color: var(--lp-muted); white-space: nowrap;
 }

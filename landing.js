@@ -44,6 +44,7 @@
   new ResizeObserver(relayout).observe(gate);
   if (document.fonts) document.fonts.ready.then(relayout);
   window.addEventListener("load", relayout);
+  window.addEventListener("resize", relayout);  // the suite app bar fires one after it renders
 
   /* ---- ↑/↓ page one screen at a time (rule 2) ---- */
   let target = null;
