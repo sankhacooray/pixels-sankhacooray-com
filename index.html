@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pixels · sankhacooray</title>
-<meta name="description" content="Turn a list of ideas into a finished image set. Pixels batch-searches Pexels, smart-crops every photo to a square and saves your picks to Google Drive.">
+<title>Pixels - batch Pexels search, smart square crops</title>
+<meta name="description" content="Write a list of queries, batch-search Pexels, crop every photo to a 2048px square around its subject and save the set to Google Drive. Invitation only.">
 <link rel="canonical" href="https://pixels.sankhacooray.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pixels · sankhacooray">
-<meta property="og:title" content="Pixels · sankhacooray">
-<meta property="og:description" content="Turn a list of ideas into a finished image set. Pixels batch-searches Pexels, smart-crops every photo to a square and saves your picks to Google Drive.">
+<meta property="og:title" content="Pixels - batch Pexels search, smart square crops">
+<meta property="og:description" content="A list of queries in, a finished image set out: Pexels search, saliency crop to 2048px squares, keyboard picking, saved to your Google Drive.">
 <meta property="og:url" content="https://pixels.sankhacooray.com/">
 <meta property="og:image" content="https://pixels.sankhacooray.com/assets/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Pixels: a list of queries becomes a grid of square photos picked from Pexels">
+<meta property="og:image:alt" content="Pixels: a list of nine search queries beside a grid of square photos cropped from Pexels results, half of them ticked as selected.">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pixels · sankhacooray">
-<meta name="twitter:description" content="Turn a list of ideas into a finished image set. Pixels batch-searches Pexels, smart-crops every photo to a square and saves your picks to Google Drive.">
+<meta name="twitter:title" content="Pixels - batch Pexels search, smart square crops">
+<meta name="twitter:description" content="A list of queries in, a finished image set out: Pexels search, saliency crop to 2048px squares, keyboard picking, saved to your Google Drive.">
 <meta name="twitter:image" content="https://pixels.sankhacooray.com/assets/og-image.png?v=2">
-<meta name="twitter:image:alt" content="Pixels: a list of queries becomes a grid of square photos picked from Pexels">
+<meta name="twitter:image:alt" content="Pixels: a list of nine search queries beside a grid of square photos cropped from Pexels results, half of them ticked as selected.">
 
 <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -32,6 +32,45 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="pixels">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Pixels",
+  "url": "https://pixels.sankhacooray.com/",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Any modern browser",
+  "description": "Batch-searches the Pexels API from a list of queries, smart-crops every result to a 2048 x 2048 square around its subject and saves the chosen photos to a Google Drive folder. Access is by invitation.",
+  "browserRequirements": "Requires JavaScript and a Google sign-in; access is by invitation.",
+  "featureList": [
+    "Batch search a list of queries against Pexels",
+    "Saliency square crop to 2048 x 2048 with a centre-crop fallback",
+    "Keyboard photo viewer for picking a set",
+    "Zip download of originals or crops",
+    "Save and prune sets in Google Drive"
+  ],
+  "isAccessibleForFree": true,
+  "author": { "@type": "Person", "name": "Sankha Cooray", "url": "https://sankhacooray.com" },
+  "creditText": "Photos provided by Pexels"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Pixels teaser: a list of queries becomes an image set",
+  "description": "A 52-second walkthrough with narration: search Pexels, batch a list of queries, smart-crop every photo, pick the keepers from the keyboard and save the set to Google Drive.",
+  "thumbnailUrl": "https://pixels.sankhacooray.com/assets/video/teaser-poster.jpg",
+  "uploadDate": "2026-12-12",
+  "duration": "PT52S",
+  "contentUrl": "https://pixels.sankhacooray.com/assets/video/teaser.mp4",
+  "embedUrl": "https://pixels.sankhacooray.com/#watch",
+  "width": 1280,
+  "height": 720,
+  "inLanguage": "en"
+}
+</script>
 
 <script>
   /* Before first paint: saved theme, and skip the landing page when a session is live. */
@@ -50,7 +89,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap"></noscript>
-<link rel="stylesheet" href="landing.css?v=20261212a">
+<link rel="stylesheet" href="landing.css?v=20261212b">
 <script src="https://accounts.google.com/gsi/client" async></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"></noscript>
@@ -59,7 +98,7 @@
 
 
 </style>
-<link rel="stylesheet" href="app.css?v=20261212a">
+<link rel="stylesheet" href="app.css?v=20261212b">
 </head>
 <body>
 
@@ -73,6 +112,7 @@
       <a href="#how">How it works</a>
       <a href="#crop">Smart crop</a>
       <a href="#viewer">Viewer</a>
+      <a href="#build">Under the hood</a>
     </nav>
     <div class="lp-bar-right">
       <button class="lp-icon lp-theme" type="button" aria-label="Switch theme"><i class="fa-solid fa-moon"></i><i class="fa-solid fa-sun"></i></button>
@@ -85,7 +125,7 @@
       <div class="lp-inner">
         <div>
           <p class="lp-eyebrow">Pexels · smart crop · Google Drive</p>
-          <h1>A list of ideas in, <em>a finished image set</em> out.</h1>
+          <h1>A list of queries in, <em>a finished image set</em> out.</h1>
           <p class="lp-lede">Write your queries one per line. Pixels searches Pexels for each, crops every photo to a square around its subject, and saves the ones you pick to Google Drive.</p>
           <div class="lp-credit">
             <span class="lp-pill"><i class="fa-solid fa-camera"></i>Free photos and videos from Pexels</span>
@@ -226,6 +266,30 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <section class="lp-group" id="build">
+      <div class="lp-inner">
+        <div class="lp-head">
+          <div><p class="lp-eyebrow">Under the hood</p><h2>A static page with <em>no API key</em> in it.</h2></div>
+          <p>Pixels is a single static page on GitHub Pages. The two parts worth explaining are how it reaches the Pexels API without holding a key, and how it decides where to cut a square.</p>
+        </div>
+        <div class="lp-cards">
+          <article class="lp-card">
+            <div class="lp-card-head"><span class="lp-ic"><i class="fa-solid fa-key"></i></span><h3>An Apps Script proxy holds the API key</h3></div>
+            <p>The browser never sees the Pexels API key. A small Google Apps Script web app keeps it in Script Properties, calls <a href="https://www.pexels.com/api/documentation/" target="_blank" rel="noopener">the Pexels API</a> on the page's behalf and caches each query for an hour, which is what makes the free tier's 200 requests an hour workable. The same script reads the preset query groups from a Google Sheet and writes saved photos to Drive.</p>
+          </article>
+          <article class="lp-card">
+            <div class="lp-card-head"><span class="lp-ic"><i class="fa-solid fa-wand-magic-sparkles"></i></span><h3>smartcrop.js does the content-aware cropping</h3></div>
+            <p>Each square is cut by <a href="https://github.com/jwagner/smartcrop.js" target="_blank" rel="noopener">smartcrop.js</a>, which scores a photo for edges, skin-like colour and saturation, then ranks candidate crops instead of taking the middle. The output is 2048 × 2048, and when nothing stands out it falls back to the centre crop.</p>
+          </article>
+          <article class="lp-card">
+            <div class="lp-card-head"><span class="lp-ic"><i class="fa-solid fa-circle-info"></i></span><h3>What Pixels is not</h3></div>
+            <p>It is not a Pexels bulk downloader and not an image editor. There is no upload — it only crops photos that came out of Pexels — and access is by invitation, so there is nothing here to try without one. All media is used under the <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>, credited to Pexels on every surface.</p>
+          </article>
+        </div>
+        <p class="lp-build">The client, the connector architecture and the proxy notes are public on <a href="https://github.com/sankhacooray/pixels-sankhacooray-com" target="_blank" rel="noopener">GitHub</a>. The rest of the work lives at <a href="https://sankhacooray.com" target="_blank" rel="noopener">sankhacooray.com</a>.</p>
+      </div>
       <footer class="lp-foot">
         <span>pixels</span><span class="dot">·</span>
         <a href="https://sankhacooray.com" target="_blank" rel="noopener" class="hide-sm">Sankha Cooray</a><span class="dot hide-sm">·</span>
@@ -311,16 +375,16 @@
 
 <footer class="appfooter">Pixels · Media from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></footer>
 
-<script src="config.js?v=20261212a"></script>
+<script src="config.js?v=20261212b"></script>
 <!-- Data engine + connector host (the pluggable platform) -->
 <script src="vendor/jszip.min.js"></script>
 <script src="vendor/smartcrop.min.js"></script>
-<script src="engine.js?v=20261212a"></script>
-<script src="host.js?v=20261212a"></script>
-<script src="processors/square-smart.js?v=20261212a"></script>
-<script src="connectors/puzzle-builder.js?v=20261212a"></script>
-<script src="connectors/saved.js?v=20261212a"></script>
-<script src="landing.js?v=20261212a"></script>
+<script src="engine.js?v=20261212b"></script>
+<script src="host.js?v=20261212b"></script>
+<script src="processors/square-smart.js?v=20261212b"></script>
+<script src="connectors/puzzle-builder.js?v=20261212b"></script>
+<script src="connectors/saved.js?v=20261212b"></script>
+<script src="landing.js?v=20261212b"></script>
 <script>
   const $ = (s) => document.querySelector(s);
   const API_BASE = window.PIXELS_API_BASE || "";

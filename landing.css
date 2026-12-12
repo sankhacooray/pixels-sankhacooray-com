@@ -166,6 +166,11 @@ html[data-theme="dark"] .lp-theme .fa-moon { display: none; }
   background: var(--lp-surface-2); font: 500 11px/1 "JetBrains Mono", monospace; color: var(--lp-muted);
 }
 
+/* ---- Under the hood: prose cards and the one-line build note ---- */
+.lp-build { margin: clamp(14px, 2.4vh, 26px) 0 0; max-width: 760px; color: var(--lp-muted); font-size: clamp(14px, 2vh, 16px); }
+.lp-card p a, .lp-build a { color: var(--lp-accent); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+.lp-card p a:hover, .lp-build a:hover { color: var(--lp-accent-hi); }
+
 /* ---- Smart crop mechanism (rules 3, 16) ---- */
 /* One row, equal image heights: the original is 300:406, so its square crop
    is 73.9% of its height (smart = top, centre = 13.05% down). */
